@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Flag of Somaliland">
+  <title>Flag of Somaliland</title>
+  <!-- Three horizontal bands: green, white, red -->
+  <rect width="900" height="600" fill="#FFFFFF"/>
+  <rect width="900" height="180" fill="#4E9F3D"/>
+  <rect y="420" width="900" height="180" fill="#CE1126"/>
+
+  <!-- Shahada in the white band, above the star -->
+  <text x="450" y="255" text-anchor="middle" font-family="'Noto Naskh Arabic','Traditional Arabic',serif" font-size="54" fill="#000000">
+    لا إله إلا الله محمد رسول الله
+  </text>
+
+  <!-- Black five-pointed star, centered in the white band -->
+  <path fill="#000000" d="
+    M450,300
+    L468.6,357.6
+    L529.2,357.6
+    L480.3,393.4
+    L498.9,451
+    L450,415.2
+    L401.1,451
+    L419.7,393.4
+    L370.8,357.6
+    L431.4,357.6
+    Z"/>
+</svg>
