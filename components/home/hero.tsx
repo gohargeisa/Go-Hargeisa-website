@@ -115,6 +115,27 @@ export function Hero({ locale }: { locale: Locale }) {
             </button>
           ))}
         </motion.div>
+        <motion.div
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, delay: 0.6 }}
+  className="mt-8 flex flex-wrap justify-center gap-3"
+>
+  {[
+    { number: "150+", label: "Hotels" },
+    { number: "300+", label: "Restaurants" },
+    { number: "500+", label: "Places" },
+    { number: "4.8", label: "Rating" },
+  ].map((item) => (
+    <div
+      key={item.label}
+      className="rounded-2xl bg-white/15 backdrop-blur-md px-5 py-3 text-white border border-white/10"
+    >
+      <div className="text-xl font-semibold">{item.number}</div>
+      <div className="text-xs text-white/80">{item.label}</div>
+    </div>
+  ))}
+</motion.div>
       </div>
     </section>
   );

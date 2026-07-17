@@ -2,8 +2,9 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Menu, X, Compass } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import type { Locale } from "@/lib/i18n/config";
 import { LanguageSwitcher } from "./language-switcher";
@@ -42,18 +43,22 @@ export function SiteHeader({ locale }: { locale: Locale }) {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all ${
-        scrolled ? "glass shadow-glass" : "bg-transparent"
-      }`}
-    >
+  className={`fixed top-0 left-0 right-0 z-50 transition-all ${
+    scrolled ? "glass shadow-glass" : "bg-transparent"
+  }`}
+>
       <div className="container-px mx-auto flex h-16 md:h-20 items-center justify-between">
         <Link
           href={`/${locale}`}
           className="flex items-center gap-2 font-display text-lg md:text-xl font-semibold"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-white">
-            <Compass size={18} />
-          </span>
+          <Image
+  src="/images/logo.png"
+  alt="Go Hargeisa"
+  width={42}
+  height={42}
+  className="rounded-full"
+/>
           Go Hargeisa
         </Link>
 
