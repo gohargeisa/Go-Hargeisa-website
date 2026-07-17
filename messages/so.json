@@ -18,10 +18,10 @@
   },
   "hero": {
     "eyebrow": "Caasimadda Somaliland",
-    "title": "Soo Sahami Hargeysa",
-    "subtitle": "Waddooyin ganacsi oo qadiim ah, martigelin diirran, iyo magaalo dib u dhisaysa inay noqoto mid ka mid ah wejiyada ugu soo jiidashada Geeska Afrika.",
-    "searchPlaceholder": "Raadi hudheello, maqaayado, meelo aad booqato\u2026",
-    "searchButton": "Raadi"
+"title": "Soo Sahami Hargeysa",
+"subtitle": "Soo hel hudheellada ugu fiican, maqaayadaha, kafateeriyada iyo meelaha dalxiiska ee Hargeysa, kuna raaxayso dhaqanka iyo quruxda Geeska Afrika.",
+"searchPlaceholder": "Raadi hudheello, maqaayado iyo meelo aad booqato…",
+"searchButton": "Raadi"
   },
   "home": {
     "destinationsTitle": "Meelaha Caanka ah",

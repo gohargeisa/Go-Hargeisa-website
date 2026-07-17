@@ -15,9 +15,9 @@ interface LocaleMeta {
 }
 
 export const localeConfig: Record<Locale, LocaleMeta> = {
-  en: { label: "English", dir: "ltr", flagEmoji: "🇬🇧" },
-  ar: { label: "العربية", dir: "rtl", flagEmoji: "🇦🇪" },
-  so: { label: "Af-Soomaali", dir: "ltr", flagSrc: "/flags/somaliland.svg" },
+  en: { label: "English", dir: "ltr", flagSrc: "/flags/uk.png" },
+ar: { label: "العربية", dir: "rtl", flagSrc: "/flags/uae.png" },
+so: { label: "Af-Soomaali", dir: "ltr", flagSrc: "/flags/somaliland.png" },
 };
 
 export function isLocale(value: string): value is Locale {

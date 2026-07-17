@@ -30,11 +30,11 @@ export function Hero({ locale }: { locale: Locale }) {
   return (
     <section className="relative h-[92vh] min-h-[640px] w-full overflow-hidden">
       <Image
-        src={placeholderImage("Hargeisa Skyline at Golden Hour", { tone: "primary" })}
+        src="/images/hargeisa.png"
         alt="Panoramic view of Hargeisa at golden hour"
         fill
         priority
-        className="object-cover"
+        className="object-cover animate-[zoom_12s_ease-in-out_infinite]"
       />
       <div className="absolute inset-0 bg-hero-gradient" />
 
